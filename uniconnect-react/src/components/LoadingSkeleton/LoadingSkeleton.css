@@ -1,0 +1,138 @@
+/* Loading Skeleton Styles */
+
+.skeleton {
+    background: linear-gradient(90deg,
+            rgba(255, 255, 255, 0.05) 25%,
+            rgba(255, 255, 255, 0.1) 50%,
+            rgba(255, 255, 255, 0.05) 75%);
+    background-size: 200% 100%;
+    animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-pulse {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Card Skeleton */
+.skeleton-card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.skeleton-card-header {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.skeleton-card-title {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.skeleton-card-footer {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+/* List Item Skeleton */
+.skeleton-list-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    align-items: center;
+}
+
+.skeleton-list-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Profile Skeleton */
+.skeleton-profile {
+    position: relative;
+}
+
+.skeleton-profile-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: -50px;
+}
+
+.skeleton-avatar {
+    border: 4px solid var(--card-bg, #1a1a2e);
+}
+
+/* Table Skeleton */
+.skeleton-table {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.skeleton-table-header,
+.skeleton-table-row {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+}
+
+.skeleton-table-header {
+    background: rgba(255, 255, 255, 0.03);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.skeleton-table-row {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* Page Skeleton */
+.skeleton-page {
+    padding: 2rem;
+}
+
+.skeleton-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.skeleton-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: light) {
+    .skeleton {
+        background: linear-gradient(90deg,
+                rgba(0, 0, 0, 0.05) 25%,
+                rgba(0, 0, 0, 0.1) 50%,
+                rgba(0, 0, 0, 0.05) 75%);
+        background-size: 200% 100%;
+    }
+
+    .skeleton-card {
+        background: rgba(0, 0, 0, 0.03);
+    }
+}

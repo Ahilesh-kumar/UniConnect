@@ -1,0 +1,35 @@
+# Only include UniConnect project folders
+/*
+!uniconnect-backend/
+!uniconnect-react/
+!.gitignore
+!README.md
+
+# Python
+uniconnect-backend/instance/
+uniconnect-backend/app/__pycache__/
+uniconnect-backend/app/models/__pycache__/
+uniconnect-backend/app/routes/__pycache__/
+uniconnect-backend/app/utils/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node
+uniconnect-react/node_modules/
+uniconnect-react/dist/
+uniconnect-react/.env
+
+# Lint reports (generated files)
+uniconnect-react/eslint-report.json
+uniconnect-react/lint_errors.txt
+uniconnect-react/lint_output.txt
+uniconnect-react/lint_report.txt
+uniconnect-react/lint_report2.txt
+
+# Uploads
+uniconnect-backend/uploads/
+
+# OS
+.DS_Store
+Thumbs.db

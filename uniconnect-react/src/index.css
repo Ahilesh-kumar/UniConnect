@@ -1,0 +1,135 @@
+:root {
+  /* Hyper-Modern Neon Palette */
+  --neon-purple: #b026ff;
+  --neon-blue: #3b82f6;
+  --neon-cyan: #00f0ff;
+  --neon-pink: #ff007f;
+  --neon-green: #0aff60;
+
+  --primary: var(--neon-purple);
+  --primary-glow: rgba(176, 38, 255, 0.6);
+  --accent: var(--neon-cyan);
+
+  /* Deep Space Backgrounds */
+  --bg-deep: #030014;
+  --bg-stars: #05021c;
+
+  /* Advanced Glass Tokens */
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --glass-shine: linear-gradient(135deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0) 50%,
+      rgba(255, 255, 255, 0.1) 100%);
+
+  --font-sans: 'Outfit', 'Inter', system-ui, sans-serif;
+}
+
+/* Base Setup */
+body {
+  background-color: var(--bg-deep);
+  color: white;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  /* Neural Noise Texture */
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+/* ==============================
+   Hyper-Real Lighting Effects
+   ============================== */
+
+/* Spotlight Glow */
+.spotlight {
+  position: fixed;
+  width: 50vw;
+  height: 50vh;
+  background: radial-gradient(circle, rgba(76, 29, 149, 0.3), transparent 70%);
+  top: -20%;
+  left: -20%;
+  filter: blur(80px);
+  z-index: -1;
+  animation: breathe 10s infinite alternate;
+}
+
+@keyframes breathe {
+  0% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+
+  100% {
+    opacity: 0.8;
+    transform: scale(1.2);
+  }
+}
+
+/* Neon Text Glow */
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5),
+    0 0 20px var(--primary-glow),
+    0 0 40px var(--primary-glow);
+}
+
+/* ==============================
+   Premium Glass Components
+   ============================== */
+
+.glass-panel {
+  background: rgba(10, 10, 20, 0.6);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: var(--glass-border);
+  box-shadow:
+    0 4px 30px rgba(0, 0, 0, 0.5),
+    inset 0 0 20px rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+}
+
+/* Interactive Card with 'Sheen' */
+.hover-card {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.hover-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.1),
+      transparent);
+  transform: skewX(-20deg);
+  transition: 0.5s;
+}
+
+.hover-card:hover::after {
+  left: 150%;
+  transition: 0.7s ease-in-out;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 20px 40px -5px rgba(176, 38, 255, 0.4);
+  border-color: var(--neon-purple);
+}
+
+/* ==============================
+   Scrollbar
+   ============================== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--neon-purple), var(--neon-cyan));
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
